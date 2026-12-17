@@ -1,0 +1,67 @@
+{
+  "name": "@wxg-prc-cpg/browser-skill-agh-plugin",
+  "version": "0.7.0",
+  "description": "BrowserSkill for Agnes Harness: registers the browser-skill agent skill and guides on-demand bsk CLI plus browser extension setup.",
+  "type": "module",
+  "license": "MIT",
+  "exports": "./index.mjs",
+  "files": [
+    "index.mjs",
+    "skills",
+    "README.md",
+    "LICENSE"
+  ],
+  "keywords": [
+    "agh-plugin",
+    "browserskill",
+    "browser-automation"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Tencent/BrowserSkill.git",
+    "directory": "packages/browser-skill-agh-plugin"
+  },
+  "homepage": "https://github.com/Tencent/BrowserSkill#readme",
+  "engines": {
+    "agh": ">=0.1.0 <0.2.0"
+  },
+  "agnes": {
+    "plugins": [
+      {
+        "export": "main",
+        "apiRange": "^5.0.0",
+        "id": "ext:wxg-prc-cpg-browser-skill/main",
+        "inject": [
+          "skills"
+        ],
+        "metadata": {
+          "displayName": "BrowserSkill",
+          "summary": "Registers the browser-skill agent skill so the host agent can drive a real browser through the bsk CLI.",
+          "locales": {
+            "zh-CN": {
+              "displayName": "浏览器技能",
+              "summary": "注册 browser-skill 技能，让智能体通过 bsk CLI 驱动真实浏览器。",
+              "description": "注册 browser-skill 技能，让智能体通过 BrowserSkill bsk CLI 驱动真实 Chrome、Edge 或 Firefox 浏览器，支持会话隔离与按需安装 CLI 和浏览器扩展。"
+            }
+          },
+          "description": "Registers the bundled browser-skill skill so the host agent can drive a real Chrome, Edge, or Firefox browser through the BrowserSkill bsk CLI, with session-scoped isolation and on-demand CLI plus extension setup guidance."
+        }
+      }
+    ],
+    "provides": [
+      "skills"
+    ],
+    "metadata": {
+      "displayName": "BrowserSkill",
+      "summary": "Registers the browser-skill agent skill so the host agent can drive a real browser through the bsk CLI.",
+      "locales": {
+        "zh-CN": {
+          "displayName": "浏览器技能",
+          "summary": "注册 browser-skill 技能，让智能体通过 bsk CLI 驱动真实浏览器。",
+          "description": "注册 browser-skill 技能，让智能体通过 BrowserSkill bsk CLI 驱动真实 Chrome、Edge 或 Firefox 浏览器，支持会话隔离与按需安装 CLI 和浏览器扩展。"
+        }
+      },
+      "description": "Registers the bundled browser-skill skill so the host agent can drive a real Chrome, Edge, or Firefox browser through the BrowserSkill bsk CLI, with session-scoped isolation and on-demand CLI plus extension setup guidance."
+    }
+  }
+}
